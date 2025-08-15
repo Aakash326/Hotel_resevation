@@ -1,0 +1,56 @@
+2025-08-15 08:56:20,438 - INFO - Succesfully read the YAML file
+2025-08-15 08:56:20,438 - INFO - Loading data from RAW directory
+2025-08-15 08:56:20,438 - INFO - Loading data
+2025-08-15 08:56:20,483 - INFO - Loading data
+2025-08-15 08:56:20,494 - INFO - Starting our Data Processing step
+2025-08-15 08:56:20,494 - INFO - Dropping the columns
+2025-08-15 08:56:20,499 - ERROR - Error during preprocess step "['Unnamed: 0'] not found in axis"
+2025-08-15 08:56:20,499 - ERROR - Error during preprocessing pipeline Error in /Users/saiaakash/Desktop/mlops/Hotel-reservation/src/data_preprocessing.py , line 32 : Error while preprocess data
+2025-08-15 08:56:32,647 - INFO - Succesfully read the YAML file
+2025-08-15 08:56:32,648 - INFO - Loading data from RAW directory
+2025-08-15 08:56:32,648 - INFO - Loading data
+2025-08-15 08:56:32,683 - INFO - Loading data
+2025-08-15 08:56:32,692 - INFO - Starting our Data Processing step
+2025-08-15 08:56:32,692 - INFO - Dropping the columns
+2025-08-15 08:56:32,693 - ERROR - Error during preprocess step "['Unnamed: 0'] not found in axis"
+2025-08-15 08:56:32,693 - ERROR - Error during preprocessing pipeline Error in /Users/saiaakash/Desktop/mlops/Hotel-reservation/src/data_preprocessing.py , line 32 : Error while preprocess data
+2025-08-15 08:59:47,662 - INFO - Succesfully read the YAML file
+2025-08-15 08:59:47,662 - INFO - Loading data from RAW directory
+2025-08-15 08:59:47,662 - INFO - Loading data
+2025-08-15 08:59:47,699 - INFO - Loading data
+2025-08-15 08:59:47,710 - INFO - Starting our Data Processing step
+2025-08-15 08:59:47,710 - INFO - Dropping the columns
+2025-08-15 08:59:47,714 - INFO - Dropped columns: ['Booking_ID']
+2025-08-15 08:59:47,722 - INFO - Applying Label Encoding
+2025-08-15 08:59:47,732 - INFO - Label Mappings are : 
+2025-08-15 08:59:47,732 - INFO - type_of_meal_plan : {'Meal Plan 1': np.int64(0), 'Meal Plan 2': np.int64(1), 'Meal Plan 3': np.int64(2), 'Not Selected': np.int64(3)}
+2025-08-15 08:59:47,732 - INFO - required_car_parking_space : {np.int64(0): np.int64(0), np.int64(1): np.int64(1)}
+2025-08-15 08:59:47,732 - INFO - room_type_reserved : {'Room_Type 1': np.int64(0), 'Room_Type 2': np.int64(1), 'Room_Type 3': np.int64(2), 'Room_Type 4': np.int64(3), 'Room_Type 5': np.int64(4), 'Room_Type 6': np.int64(5), 'Room_Type 7': np.int64(6)}
+2025-08-15 08:59:47,732 - INFO - market_segment_type : {'Aviation': np.int64(0), 'Complementary': np.int64(1), 'Corporate': np.int64(2), 'Offline': np.int64(3), 'Online': np.int64(4)}
+2025-08-15 08:59:47,732 - INFO - repeated_guest : {np.int64(0): np.int64(0), np.int64(1): np.int64(1)}
+2025-08-15 08:59:47,732 - INFO - booking_status : {'Canceled': np.int64(0), 'Not_Canceled': np.int64(1)}
+2025-08-15 08:59:47,732 - INFO - Doing Skewness HAndling
+2025-08-15 08:59:47,735 - INFO - Starting our Data Processing step
+2025-08-15 08:59:47,735 - INFO - Dropping the columns
+2025-08-15 08:59:47,735 - INFO - Dropped columns: ['Booking_ID']
+2025-08-15 08:59:47,738 - INFO - Applying Label Encoding
+2025-08-15 08:59:47,740 - INFO - Label Mappings are : 
+2025-08-15 08:59:47,740 - INFO - type_of_meal_plan : {'Meal Plan 1': np.int64(0), 'Meal Plan 2': np.int64(1), 'Meal Plan 3': np.int64(2), 'Not Selected': np.int64(3)}
+2025-08-15 08:59:47,740 - INFO - required_car_parking_space : {np.int64(0): np.int64(0), np.int64(1): np.int64(1)}
+2025-08-15 08:59:47,740 - INFO - room_type_reserved : {'Room_Type 1': np.int64(0), 'Room_Type 2': np.int64(1), 'Room_Type 3': np.int64(2), 'Room_Type 4': np.int64(3), 'Room_Type 5': np.int64(4), 'Room_Type 6': np.int64(5), 'Room_Type 7': np.int64(6)}
+2025-08-15 08:59:47,740 - INFO - market_segment_type : {'Aviation': np.int64(0), 'Complementary': np.int64(1), 'Corporate': np.int64(2), 'Offline': np.int64(3), 'Online': np.int64(4)}
+2025-08-15 08:59:47,740 - INFO - repeated_guest : {np.int64(0): np.int64(0), np.int64(1): np.int64(1)}
+2025-08-15 08:59:47,740 - INFO - booking_status : {'Canceled': np.int64(0), 'Not_Canceled': np.int64(1)}
+2025-08-15 08:59:47,740 - INFO - Doing Skewness HAndling
+2025-08-15 08:59:47,741 - INFO - Handling Imbalanced Data
+2025-08-15 08:59:47,841 - INFO - Data balanced sucesffuly
+2025-08-15 08:59:47,842 - INFO - Starting our Feature selection step
+2025-08-15 08:59:50,007 - INFO - Features selected : ['lead_time' 'no_of_special_requests' 'avg_price_per_room' 'arrival_month'
+ 'arrival_date' 'market_segment_type' 'no_of_week_nights'
+ 'no_of_weekend_nights' 'type_of_meal_plan' 'room_type_reserved']
+2025-08-15 08:59:50,008 - INFO - Feature slection completed sucesfully
+2025-08-15 08:59:50,011 - INFO - Saving our data in processed folder
+2025-08-15 08:59:50,059 - INFO - Data saved sucesfuly to artifacts/processed/processed_train.csv
+2025-08-15 08:59:50,059 - INFO - Saving our data in processed folder
+2025-08-15 08:59:50,068 - INFO - Data saved sucesfuly to artifacts/processed/processed_test.csv
+2025-08-15 08:59:50,068 - INFO - Data processing completed sucesfully

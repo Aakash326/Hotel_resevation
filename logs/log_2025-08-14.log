@@ -1,0 +1,20 @@
+2025-08-14 13:49:41,212 - INFO - Succesfully read the YAML file
+2025-08-14 13:50:39,737 - INFO - Succesfully read the YAML file
+2025-08-14 13:50:39,738 - INFO - Data Ingestion started with my_bucket_362 and file is  Hotel_Reservations.csv
+2025-08-14 13:50:39,738 - INFO - Starting data ingestion process
+2025-08-14 13:50:42,742 - WARNING - Compute Engine Metadata server unavailable on attempt 1 of 3. Reason: timed out
+2025-08-14 13:50:43,657 - WARNING - Compute Engine Metadata server unavailable on attempt 2 of 3. Reason: [Errno 64] Host is down
+2025-08-14 13:50:45,818 - WARNING - Compute Engine Metadata server unavailable on attempt 3 of 3. Reason: [Errno 64] Host is down
+2025-08-14 13:50:45,820 - WARNING - Authentication failed using Compute Engine authentication due to unavailable metadata server.
+2025-08-14 13:50:45,821 - ERROR - Error while downloading the csv file
+2025-08-14 13:50:45,822 - ERROR - CustomException : Error in /Users/saiaakash/Desktop/mlops/Hotel-reservation/src/data_ingestion.py , line 25 : Failed to downlaod csv file 
+2025-08-14 13:50:45,822 - INFO - Data ingestion completed
+2025-08-14 13:53:58,884 - INFO - Succesfully read the YAML file
+2025-08-14 13:53:58,885 - INFO - Data Ingestion started with my_bucket_362 and file is  Hotel_Reservations.csv
+2025-08-14 13:53:58,885 - INFO - Starting data ingestion process
+2025-08-14 13:54:02,212 - INFO - CSV file is sucesfully downloaded to artifacts/raw/raw.csv
+2025-08-14 13:54:02,212 - INFO - Starting the splitting process
+2025-08-14 13:54:02,397 - INFO - Train data saved to artifacts/raw/train.csv
+2025-08-14 13:54:02,397 - INFO - Test data saved to artifacts/raw/test.csv
+2025-08-14 13:54:02,398 - INFO - Data ingestion completed sucesfully
+2025-08-14 13:54:02,398 - INFO - Data ingestion completed
