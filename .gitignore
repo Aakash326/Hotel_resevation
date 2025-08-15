@@ -1,3 +1,7 @@
+# Secrets - VERY IMPORTANT
+n8n-464215-33ca53e865e8.json
+*.json
+
 # Python cache and compiled files
 __pycache__/
 *.pyc
@@ -18,11 +22,6 @@ artifacts/
 # IDE / Editor specific folders
 .idea/
 .vscode/
-
-# Secrets - VERY IMPORTANT
-# This will ignore the n8n-....json file.
-# Be careful not to commit any other secret files.
-*.json
 
 # Downloaded SDKs and archives
 google-cloud-sdk/
